@@ -1,0 +1,34 @@
+# First Steps
+To start its development it is necessary to clone the project
+
+`git clone https://github.com/Farma-Authoring-Tool/farma-api.git`
+
+in the first configuration it is necessary to install the dependencies
+
+`docker compose run --rm api bundle install`
+
+and create the database
+
+`docker compose run --rm api rails db:create`
+
+done that run `docker compose up api -d` and access 'loclhost::3000/teams' to view the index screen
+
+so it is necessary to ensure that the development is starting with the updated codes and from the main branch, for this the checkout and pull is performed
+
+`git checkout main`
+
+`git pull`
+
+after these first steps, it is necessary to create the branch where the development will be carried out
+
+`git checkout -b github_user/issue_number/type/issue_description`
+
+at the end of development, before committing and pushing, it is necessary to run the tests below
+
+`docker compose run --rm api bundle exec rubocop`
+
+`docker compose run --rm api bundle exec breakman`
+
+`docker compose run --rm api bundle exec rubycritic --no-browser`
+
+`docker compose run --rm api bundle exec rails test`
