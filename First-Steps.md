@@ -13,7 +13,7 @@ otherwise
 ### 2. Access the project folder
 Access the cdms folder:
 
-$ cd farma-api
+    $ cd farma-api
 
 ### 3. Install the Dependencies:
 in the first configuration it is necessary to install the dependencies:
