@@ -6,9 +6,10 @@ Use the commands below to clone the project:
 
     $ git clone https://github.com/Farma-Authoring-Tool/farma-api.git
 
-in the first configuration it is necessary to install the dependencies
+### 2. Install the Dependencies:
+in the first configuration it is necessary to install the dependencies:
 
-   $ docker compose run --rm api bundle install
+    $ docker compose run --rm api bundle install
 
 and create the database
 
