@@ -10,7 +10,12 @@ otherwise
 
     $ git clone git@github.com:Farma-Authoring-Tool/farma-api.git
 
-### 2. Install the Dependencies:
+### 2. Access the project folder
+Access the cdms folder:
+
+$ cd farma-api
+
+### 3. Install the Dependencies:
 in the first configuration it is necessary to install the dependencies:
 
     $ docker compose run --rm api bundle install
