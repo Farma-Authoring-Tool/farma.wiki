@@ -1,12 +1,11 @@
 # First Steps
 To start its development it is necessary to clone the project
 
-### 1. Requirements
+### 2. Create workspace folder:
+Use the commands below to create and access the new folder:
 
-Firstly install the following applications:
-
-* [Docker Engine](https://docs.docker.com/engine/install/)
-* [Docker Compose](https://docs.docker.com/compose/install/)
+    $ mkdir workspace
+    $ cd workspace
 
 
    $ git clone https://github.com/Farma-Authoring-Tool/farma-api.git
