@@ -1,6 +1,14 @@
 # First Steps
 To start its development it is necessary to clone the project
 
+### 1. Requirements
+
+Firstly install the following applications:
+
+* [Docker Engine](https://docs.docker.com/engine/install/)
+* [Docker Compose](https://docs.docker.com/compose/install/)
+
+
    $ git clone https://github.com/Farma-Authoring-Tool/farma-api.git
 
 in the first configuration it is necessary to install the dependencies
