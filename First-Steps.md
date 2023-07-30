@@ -3,8 +3,11 @@ To start its development it is necessary to clone the project
 
 ### 1. Clone project:
 Use the commands below to clone the project:
+
     $ git clone https://github.com/Farma-Authoring-Tool/farma-api.git
+
 otherwise
+
     $ git clone git@github.com:Farma-Authoring-Tool/farma-api.git
 
 ### 2. Install the Dependencies:
