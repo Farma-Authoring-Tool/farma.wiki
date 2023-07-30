@@ -1,14 +1,10 @@
 # First Steps
 To start its development it is necessary to clone the project
 
-### 2. Create workspace folder:
-Use the commands below to create and access the new folder:
+### 1. Clone project:
+Use the commands below to clone the project:
 
-    $ mkdir workspace
-    $ cd workspace
-
-
-   $ git clone https://github.com/Farma-Authoring-Tool/farma-api.git
+    $ git clone https://github.com/Farma-Authoring-Tool/farma-api.git
 
 in the first configuration it is necessary to install the dependencies
 
