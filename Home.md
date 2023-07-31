@@ -7,6 +7,8 @@ FARMA was conceived as a means that offered functionalities for the construction
 ## Maintainers
 
 * Diego Marczal (https://github.com/dmarczal)
+
+## Contributors
 * Isabela Taques Vitek (https://github.com/isabela-tvitek)
 
 ## License
