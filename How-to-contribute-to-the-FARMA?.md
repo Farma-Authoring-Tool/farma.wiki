@@ -46,6 +46,6 @@ What FEATURE was made in this Branch? (mandatory)
 
 Checklist:
 
- [ ] Did the tests run without errors?
+ [x] Did the tests run without errors?
 
- [ ] No console errors or warnings after my change;
+ [x] No console errors or warnings after my change;
