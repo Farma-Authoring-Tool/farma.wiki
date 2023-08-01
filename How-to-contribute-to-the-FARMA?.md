@@ -5,23 +5,18 @@
 To contribute to the farm, it is necessary to comply with the standards used in the project, described below.
 
 ## Branch Types
- fix: A bug fix
 
- feat: A new feature
-
- refactor: A code change that neither fixes a bug nor adds a feature
-
- test: Adding missing tests or correcting existing tests
-
- perf: A code change that improves performance
-
- docs: Documentation only changes
-
- style: Changes that do not affect the meaning of the code (e.g. prettier format)
-
- ci: Changes to our CI configuration files and scripts
-
- chore: Changes to the build process or auxiliary tools and libraries
+| Type | MUST be used when a commit |
+|--- |--- |
+| fix | A bug fix |
+| feat | A new feature |
+| refactor | A code change that neither fixes a bug nor adds a feature |
+| test | Adding missing tests or correcting existing tests |
+| perf | A code change that improves performance |
+| docs | Documentation only changes |
+| style | Changes that do not affect the meaning of the code (e.g. prettier format) |
+| ci | Changes to our CI configuration files and scripts| 
+| chore | Changes to the build process or auxiliary tools and libraries | 
 
 ## Standard Branch
 Nomenclature chosen based on good development practices
