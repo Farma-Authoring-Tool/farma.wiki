@@ -110,7 +110,7 @@ Commit your code using the commit pattern following the [BesBest practices for D
 
     $ git commit -m "type(project): description"
 
-ex:     $ git commit -m "feat(api): exemple description"
+ex: git commit -m "feat(api): exemple description"
 
 ### 3. Push your contribution
 Send your contribution to your repository
