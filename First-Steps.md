@@ -1,4 +1,4 @@
-# First Steps
+# How to Install?
 To start its development it is necessary to clone the project
 
 ### 1. Fork CDMS repository
