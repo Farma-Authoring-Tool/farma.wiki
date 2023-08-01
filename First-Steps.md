@@ -43,35 +43,76 @@ in the first configuration it is necessary to install the dependencies:
 it is necessary to ensure that the development is starting with the updated codes and the main branch, for this the checkout and pull is performed
 
     $ git checkout main
-    $ git pull
 
+    $ git pull
 
 ### 2. Specify your Contribution
 
-and choose an issue from the backlog to develop, or create a new task and turn it into an issue
+Visit [Farma-Authoring-Tool/projects](https://github.com/orgs/Farma-Authoring-Tool/projects/1) and choose an issue from the backlog to develop, or create a new task and turn it into an issue
 
 * The title of the issue should be used as issue_description
 * The number of the issue should be used as issue_number
 
-Visit [Farma-Authoring-Tool/projects](https://github.com/orgs/Farma-Authoring-Tool/projects/1) and.
 
-after these first steps it is necessary to create the branch where the enterprise will be carried out, to name this branch it is necessary to follow the standards of the project
+### 3. Create the Branch
+after these first steps it is necessary to create the branch where the development will be carried out, to name this branch it is necessary to follow the project standards.
+
+Choose the appropriate type for your contribution and create a new branch following the [BesBest practices for Developingt practices for Developing](https://github.com/Farma-Authoring-Tool/farma-api/wiki/How-to-contribute-to-the-FARMA%3F) guidelines.
 
     $ git checkout -b github_user/issue_number/type/issue_description
 
-### 6. Run test:
+### 4. Develop your code
+
+Develop the chosen issue carefully, as your code will be linked with your github account, ensuring that everything works correctly.
+
+It is important to remember that your code will be reviewed by other developers, so it is essential that it is clean and well organized.
+
+## Run test
+
+### 1. Start the Tests Container
+
+**Note**: Docker must be running and the terminal must be open in the farma-api project folder.
+
+    $ docker compose up tests -d 
+
 at the end of development, before committing and pushing, it is necessary to run the tests below
 
+### 2. Run code quality
     $ docker compose run --rm api bundle exec rubocop
 
     $ docker compose run --rm api bundle exec breakman
 
     $ docker compose run --rm api bundle exec rubycritic --no-browser
 
-    $ docker compose run --rm api bundle exec rails test
-
 otherwise
 
     $ ./run linters
 
+### 3. Run the tests
+
+    $ docker compose run --rm api bundle exec rails test
+
+otherwise
+
     $ ./run test
+
+## Sending Pull Request
+
+Pull Request (PR) is created after development to submit a request to add contribution to the main repository, this PR will be submitted to other developers for review for approval.
+
+### 1. Add all changes
+     
+    $ git add .
+
+### 2. Commit your code
+Commit your code using the commit pattern following the [BesBest practices for Developingt practices for Developing](https://github.com/Farma-Authoring-Tool/farma-api/wiki/How-to-contribute-to-the-FARMA%3F) guidelines.
+ $ git commit -m "type(project): description"
+
+    $ git commit -m "type(project): description"
+
+ex:     $ git commit -m "feat(api): exemple description"
+
+### 3. Push your contribution
+Send your contribution to your repository
+
+    $ git push -u origin your-branch
