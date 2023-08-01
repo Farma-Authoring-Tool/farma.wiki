@@ -22,7 +22,7 @@ Access the cdms folder:
     $ cd farma-api
 
 ### 4. Install the Dependencies:
-in the first configuration it is necessary to install the dependencies:
+in the first configuration, it is necessary to install the dependencies:
 
     $ docker compose run --rm api bundle install
 
@@ -105,7 +105,7 @@ Pull Request (PR) is created after development to submit a request to add contri
     $ git add .
 
 ### 2. Commit your code
-Commit your code using the commit pattern following the [BesBest practices for Developingt practices for Developing](https://github.com/Farma-Authoring-Tool/farma-api/wiki/How-to-contribute-to-the-FARMA%3F) guidelines.
+Commit your code using the commit pattern following the [Best practices for Developing practices for Developing](https://github.com/Farma-Authoring-Tool/farma-api/wiki/How-to-contribute-to-the-FARMA%3F) guidelines.
  $ git commit -m "type(project): description"
 
     $ git commit -m "type(project): description"
