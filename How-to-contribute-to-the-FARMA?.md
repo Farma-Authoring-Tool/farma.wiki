@@ -4,15 +4,22 @@ To contribute to the farm, it is necessary to comply with the standards used in 
 
 ## Branch Types
  fix: A bug fix
- feat: A new feature
- refactor: A code change that neither fixes a bug nor adds a feature
- test: Adding missing tests or correcting existing tests
- perf: A code change that improves performance
- docs: Documentation only changes
- style: Changes that do not affect the meaning of the code (e.g. prettier format)
- ci: Changes to our CI configuration files and scripts
- chore: Changes to the build process or auxiliary tools and libraries
 
+ feat: A new feature
+
+ refactor: A code change that neither fixes a bug nor adds a feature
+
+ test: Adding missing tests or correcting existing tests
+
+ perf: A code change that improves performance
+
+ docs: Documentation only changes
+
+ style: Changes that do not affect the meaning of the code (e.g. prettier format)
+
+ ci: Changes to our CI configuration files and scripts
+
+ chore: Changes to the build process or auxiliary tools and libraries
 
 ## Standard Branch
 Nomenclature chosen based on good development practices
@@ -29,3 +36,18 @@ type(project): description
 [roptional footer(s)]
 
 Ex: feat(api): exemple de commit.
+
+## PR Template
+
+name issue
+
+What is this Branch? (mandatory)
+
+change the 'FEATURE' to the developed issue type: 
+
+What FEATURE was made in this Branch? (mandatory)
+
+Checklist
+ [ ] Did the tests run without errors?
+
+ [ ] No console errors or warnings after my change;
