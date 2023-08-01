@@ -1,5 +1,7 @@
 # How to contribute to the FARMA?
 
+**Note**: the standards defined for the project are based on good development practices
+
 To contribute to the farm, it is necessary to comply with the standards used in the project, described below.
 
 ## Branch Types
@@ -47,7 +49,8 @@ change the 'FEATURE' to the developed issue type:
 
 What FEATURE was made in this Branch? (mandatory)
 
-Checklist
+Checklist:
+
  [ ] Did the tests run without errors?
 
  [ ] No console errors or warnings after my change;
