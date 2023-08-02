@@ -1,7 +1,7 @@
 # How to Install?
 To start its development it is necessary to clone the project
 
-### 1. Fork CDMS repository
+### 1. Fork Farma API repository
 Visit [github.com/Farma-Authoring-Tool/farma-api](https://github.com/Farma-Authoring-Tool/farma-api) and fork it.
 
 ### 2. Clone project:
