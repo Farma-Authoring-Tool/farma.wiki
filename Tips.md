@@ -7,7 +7,7 @@ the run file contains some command shortcuts to be used in the project, such as 
     $ ./run {function}
 
 Ex: 
-    $ ./run linters
 
+    $ ./run linters
 
 this command will run some configured code quality tests.
