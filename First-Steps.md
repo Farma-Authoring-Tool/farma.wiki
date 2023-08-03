@@ -22,7 +22,7 @@ Access the cdms folder:
     $ cd farma-api
 
 ### 4. Install the Dependencies:
-The primary credentials in the folder must be added the two files that are found for download at this link [credentials](https://drive.google.com/drive/folders/1AIk1n20bKdPd92_XXqX-bSC3WYyEx0DG?usp=sharing)
+First, the two files found in the link [credentials](https://drive.google.com/drive/folders/1AIk1n20bKdPd92_XXqX-bSC3WYyEx0DG?usp=sharing) must be added in the config/credentials folder 
 
 in the first configuration, it is necessary to install the dependencies:
 
