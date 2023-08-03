@@ -4,6 +4,13 @@
 
 To contribute to the farm, it is necessary to comply with the standards used in the project, described below.
 
+## Standard Branch
+Nomenclature chosen based on good development practices
+
+@github_user/issue_number/type/issue_description
+
+Ex: fulano/1/feat/exemple_name_branch
+
 ## Branch Types
 
 Type     | MUST be used when a commit 
@@ -17,13 +24,6 @@ docs     | Documentation only changes
 style    | Changes that do not affect the meaning of the code (e.g. prettier format)
 ci       | Changes to our CI configuration files and scripts
 chore    | Changes to the build process or auxiliary tools and libraries
-
-## Standard Branch
-Nomenclature chosen based on good development practices
-
-@github_user/issue_number/type/issue_description
-
-Ex: fulano/1/feat/exemple_name_branch
 
 ## Standard Commit
 According to https://www.conventionalcommits.org/pt-br/v1.0.0/ the committees will follow this convention 
