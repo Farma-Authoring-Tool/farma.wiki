@@ -123,3 +123,7 @@ ex: git commit -m "feat(api): exemple description"
 Send your contribution to your repository
 
     $ git push -u origin your-branch
+
+### 4. Create the PR at the Github
+
+Fill the PR template and see the CI running to check if all tests pass.
