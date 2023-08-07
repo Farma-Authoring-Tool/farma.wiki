@@ -61,7 +61,7 @@ after these first steps it is necessary to create the branch where the developme
 
 Choose the appropriate type for your contribution and create a new branch following the [BesBest practices for Developingt practices for Developing](https://github.com/Farma-Authoring-Tool/farma-api/wiki/How-to-contribute-to-the-FARMA%3F) guidelines.
 
-    $ git checkout -b github_user/issue_number/type/issue_description
+    $ git checkout -b @github_user/issue_number/type/issue_description
 
 ### 4. Develop your code
 
@@ -80,6 +80,9 @@ It is important to remember that your code will be reviewed by other developers,
 at the end of development, before committing and pushing, it is necessary to run the tests below
 
 ### 2. Run code quality
+
+If the containers are up change `docker compose run --rm api` to `docker compose exec api`
+
     $ docker compose run --rm api bundle exec rubocop
 
     $ docker compose run --rm api bundle exec breakman
@@ -91,6 +94,8 @@ otherwise
     $ ./run linters
 
 ### 3. Run the tests
+
+If the containers are up change `docker compose run --rm api` to `docker compose exec api`
 
     $ docker compose run --rm api bundle exec rails test
 
