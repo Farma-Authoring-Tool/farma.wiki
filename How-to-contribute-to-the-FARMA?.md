@@ -38,6 +38,10 @@ Ex: feat(api): exemple de commit.
 
 <!--- Provide a general summary of your changes in the Title above -->
 
+### Title
+<!--- The title should contain the issue number and can have the same title -->
+....
+
 ### Description
 <!--- Describe your changes in detail -->
 ....
