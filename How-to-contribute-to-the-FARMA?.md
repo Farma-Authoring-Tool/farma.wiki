@@ -9,9 +9,9 @@ Nomenclature chosen based on good development practices
 
 @github_user/issue_number/type/issue_description
 
-Ex: fulano/1/feat/exemple_name_branch
+Ex: @fulano/1/feat/exemple_name_branch
 
-## Branch Types
+### Types for branch name
 
 Type     | MUST be used when a commit 
 -------- | ------------------------------------------------------------------------
@@ -30,43 +30,41 @@ According to https://www.conventionalcommits.org/pt-br/v1.0.0/ the committees wi
 
 type(project): description
 [optional body]
-[roptional footer(s)]
+[optional footer(s)]
 
 Ex: feat(api): exemple de commit.
 
 ## PR Template
 
-name issue
+<!--- Provide a general summary of your changes in the Title above -->
 
-What is this Branch? (mandatory)
+### Description
+<!--- Describe your changes in detail -->
+....
 
-change the 'FEATURE' to the developed issue type: 
+### Motivation and Context
+<!--- Why is this change required? What problem does it solve? -->
+<!--- If it fixes an open issue, please link to the issue here. -->
+....
 
-What FEATURE was made in this Branch? (mandatory)
+### How has this been tested?
+<!--- Please describe in detail how you tested your changes. -->
+<!--- Include details of your testing environment, tests ran to see how -->
+<!--- your change affects other areas of the code, etc. -->
+....
 
-Description:
+### Screenshots (if appropriate):
+....
 
-Motivation and Context:
+### Types of changes
+<!--- What types of changes does your code introduce? Put an `x` in all the boxes that apply: -->
+- [ ] Bug fix (non-breaking change which fixes an issue)
+- [ ] New feature (non-breaking change which adds functionality)
+- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
 
-How has this been tested?
-
-Screenshots (if appropriate):
-
-Types of changes
- 
-- [ ]  Bug fix (non-breaking change which fixes an issue)
-
-- [x]  New feature (non-breaking change which adds functionality)
-
-- [ ]  Breaking change (fix or feature that would cause existing functionality to not work as expected)
-
-Checklist:
-
-- [x]  My code follows the code style of this project.
-
-- [x]  My change requires a change to the documentation.
-
-- [x]  I have updated the documentation accordingly.
-
-- [x]  Did the tests run without errors?
-- [x]  No console errors or warnings after my change;
+### Checklist:
+<!--- Go over all the following points, and put an `x` in all the boxes that apply. -->
+<!--- If you're unsure about any of these, don't hesitate to ask. We're here to help! -->
+- [ ] My code follows the code style of this project.
+- [ ] My change requires a change to the documentation.
+- [ ] I have updated the documentation accordingly.
