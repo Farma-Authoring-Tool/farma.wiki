@@ -11,3 +11,7 @@ Ex:
     $ ./run linters
 
 this command will run some configured code quality tests.
+
+To see all help functions, run: 
+
+    $ ./run help
