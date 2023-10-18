@@ -36,7 +36,7 @@ in the first configuration, it is necessary to install the dependencies:
 
     $ docker compose run --rm api rails db:migrate
 
-### 6. Start 
+### 7. Start the app
 
     $ docker compose up api -d
 
