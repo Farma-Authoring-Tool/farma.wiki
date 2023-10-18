@@ -32,11 +32,15 @@ in the first configuration, it is necessary to install the dependencies:
 
     $ docker compose run --rm api rails db:create
 
+### 6. Run the migrations
+
+    $ docker compose run --rm api rails db:migrate
+
 ### 6. Start 
 
     $ docker compose up api -d
 
- and access 'loclhost::3000/teams' to view the index screen
+ and access 'http://localhost:3000' to view the rails default page
 
 ## Developing your contribution to the Project:
 
