@@ -26,19 +26,19 @@ First, the two files found in the link [credentials](https://drive.google.com/dr
 
 in the first configuration, it is necessary to install the dependencies:
 
-    $ docker compose run --rm api bundle install
+    $ docker compose run --rm app bundle install
 
 ### 5. Create database
 
-    $ docker compose run --rm api rails db:create
+    $ docker compose run --rm app rails db:create
 
 ### 6. Run the migrations
 
-    $ docker compose run --rm api rails db:migrate
+    $ docker compose run --rm app rails db:migrate
 
 ### 7. Start the containers
 
-    $ docker compose up api -d
+    $ docker compose up app -d
 
  and access 'http://localhost:3000' to view the rails default page
 
