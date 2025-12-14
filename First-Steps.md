@@ -2,7 +2,7 @@
 To start its development it is necessary to clone the project
 
 ### 1. Fork Farma API repository
-Visit [github.com/Farma-Authoring-Tool/farma-api](https://github.com/Farma-Authoring-Tool/farma) and fork it.
+Visit [github.com/Farma-Authoring-Tool/farma](https://github.com/Farma-Authoring-Tool/farma) and fork it.
 
 ### 2. Clone project:
 
