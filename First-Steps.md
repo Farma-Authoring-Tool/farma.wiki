@@ -2,7 +2,7 @@
 To start its development it is necessary to clone the project
 
 ### 1. Fork Farma API repository
-Visit [github.com/Farma-Authoring-Tool/farma-api](https://github.com/Farma-Authoring-Tool/farma-api) and fork it.
+Visit [github.com/Farma-Authoring-Tool/farma-api](https://github.com/Farma-Authoring-Tool/farma) and fork it.
 
 ### 2. Clone project:
 
@@ -10,16 +10,16 @@ Use the commands below to clone the project.
 
 with ssh configuration in git:
 
-    $ git clone git@github.com:Farma-Authoring-Tool/farma-api.git
+    $ git clone git@github.com:Farma-Authoring-Tool/farma.git
 
 otherwise
 
-    $ git clone https://github.com/Farma-Authoring-Tool/farma-api.git
+    $ git clone https://github.com/Farma-Authoring-Tool/farma.git
 
 ### 3. Access the project folder
 Access the cdms folder:
 
-    $ cd farma-api
+    $ cd farma
 
 ### 4. Install the Dependencies:
 First, the two files found in the link [credentials](https://drive.google.com/drive/folders/1AIk1n20bKdPd92_XXqX-bSC3WYyEx0DG?usp=sharing) must be added in the config/credentials folder 
@@ -85,13 +85,13 @@ at the end of development, before committing and pushing, it is necessary to run
 
 ### 2. Run code quality
 
-If the containers are up change `docker compose run --rm api` to `docker compose exec api`
+If the containers are up change `docker compose run --rm app` to `docker compose exec api`
 
-    $ docker compose run --rm api bundle exec rubocop
+    $ docker compose run --rm app bundle exec rubocop
 
-    $ docker compose run --rm api bundle exec breakman
+    $ docker compose run --rm app bundle exec breakman
 
-    $ docker compose run --rm api bundle exec rubycritic --no-browser
+    $ docker compose run --rm app bundle exec rubycritic --no-browser
 
 otherwise
 
@@ -99,9 +99,9 @@ otherwise
 
 ### 3. Run the tests
 
-If the containers are up change `docker compose run --rm api` to `docker compose exec api`
+If the containers are up change `docker compose run --rm app` to `docker compose exec app`
 
-    $ docker compose run --rm api bundle exec rails test
+    $ docker compose run --rm app bundle exec rails test
 
 otherwise
 
@@ -121,7 +121,7 @@ Commit your code using the commit pattern following the [Best practices for Deve
 
     $ git commit -m "type(project): description"
 
-ex: git commit -m "feat(api): exemple description"
+ex: git commit -m "feat(app): exemple description"
 
 ### 3. Push your contribution
 Send your contribution to your repository
